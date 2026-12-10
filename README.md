@@ -38,7 +38,7 @@ permissions:
   id-token: write
 jobs:
   preview:
-    uses: olavblj/mfg-developer-toolkit/.github/workflows/external-game-production.yml@e1b31a3998e5c4ba5c446ccb55f1e49dea6c63b7
+    uses: olavblj/mfg-developer-toolkit/.github/workflows/external-game-production.yml@4448b8e54e629c5fd9017e06359f9d07de3c473a
     with:
       project: ${{ vars.MFG_PRODUCTION_PROJECT_ID }}
       version: 0.0.${{ github.run_number }}
@@ -54,19 +54,21 @@ The production workflow sets `VITE_MFG_SHELL_ORIGIN=https://memefreegames.com` d
 VITE_MFG_SHELL_ORIGIN=https://memefreegames.com pnpm build
 ```
 
-The production API is `https://memefreegames.com/api`. The requested OIDC audience is `https://memefreegames.com/external`. The trusted uploader remains pinned to `9d3238f944fa41fcee1af74d25658641a0e46f80`. All upstream actions also use verified full commit IDs. Keep these immutable references intact.
+The production API is `https://memefreegames.com/api`. The requested OIDC audience is `https://memefreegames.com/external`. The trusted uploader is pinned to `b52ee9b0ab595e6987d02f921589535a7ffca0a1`. Callers on the earlier workflow `e1b31a3998e5c4ba5c446ccb55f1e49dea6c63b7` keep working, but its uploader rejects newer manifest fields such as `notify`, so update the `uses:` line. All upstream actions also use verified full commit IDs. Keep these immutable references intact.
 
 Read https://memefreegames.com/developers/agent.txt for the site guide.
 
 ## Staging previews for MFG testing
 
-Use staging when MFG asks you to test there. It has separate accounts and projects. Create and claim a project on the staging site, connect the repository through the GitHub App, and set the repository's Actions variable `MFG_PROJECT_ID` to that project's ID. Keep the starter's `.github/workflows/preview.yml` for this path. It runs on pushes to `main` or manual dispatch and calls:
+Use staging when MFG asks you to test there. It has separate accounts and projects. Create and claim a project on the staging site, connect the repository through the GitHub App, and set the repository's Actions variable `MFG_PROJECT_ID` to that project's ID. Keep the starter's `.github/workflows/preview.yml` for this path. It runs on pushes to `main` or manual dispatch. Point its `uses:` line at the current staging workflow:
 
 ```yaml
-uses: olavblj/mfg-developer-toolkit/.github/workflows/external-game.yml@c836638626c1cae2d486b789fd7621000b8ce6f3
+uses: olavblj/mfg-developer-toolkit/.github/workflows/external-game.yml@ac68cf9eff8c5f27b60ee89e4495ab8b7a17e8f8
 ```
 
-The staging API is `https://staging.memefreegames.com/api`. The requested audience is `https://staging.memefreegames.com/external`. The workflow builds without OIDC permission. A separate job downloads inert output and invokes the trusted uploader pinned to `9d3238f944fa41fcee1af74d25658641a0e46f80`. It creates a private staging preview. Publication remains an owner action. This workflow never publishes to production.
+The earlier `c836638626c1cae2d486b789fd7621000b8ce6f3` that the starters ship with is still admitted, but its uploader rejects newer manifest fields such as `notify`.
+
+The staging API is `https://staging.memefreegames.com/api`. The requested audience is `https://staging.memefreegames.com/external`. The workflow builds without OIDC permission. A separate job downloads inert output and invokes the trusted uploader pinned to `b52ee9b0ab595e6987d02f921589535a7ffca0a1`. It creates a private staging preview. Publication remains an owner action. This workflow never publishes to production.
 
 ## Distribution
 
