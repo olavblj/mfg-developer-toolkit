@@ -164,11 +164,12 @@ settings:
 
 overrides:
   '@mfg/achievements': file:../vendor/mfg-achievements-0.0.0.tgz
-  '@mfg/admin': file:../vendor/mfg-admin-0.0.0.tgz
+  '@mfg/age-rating': file:../vendor/mfg-age-rating-0.0.0.tgz
   '@mfg/ai': file:../vendor/mfg-ai-0.0.0.tgz
   '@mfg/analytics': file:../vendor/mfg-analytics-0.0.0.tgz
   '@mfg/audio': file:../vendor/mfg-audio-0.0.0.tgz
   '@mfg/character': file:../vendor/mfg-character-0.0.0.tgz
+  '@mfg/feedback': file:../vendor/mfg-feedback-0.0.0.tgz
   '@mfg/game-deploy': file:../vendor/mfg-game-deploy-0.0.0.tgz
   '@mfg/identity': file:../vendor/mfg-identity-0.0.0.tgz
   '@mfg/input': file:../vendor/mfg-input-0.0.0.tgz
@@ -177,11 +178,17 @@ overrides:
   '@mfg/loot': file:../vendor/mfg-loot-0.0.0.tgz
   '@mfg/lore': file:../vendor/mfg-lore-0.0.0.tgz
   '@mfg/marketplace': file:../vendor/mfg-marketplace-0.0.0.tgz
+  '@mfg/match': file:../vendor/mfg-match-0.0.0.tgz
+  '@mfg/matchmaking': file:../vendor/mfg-matchmaking-0.0.0.tgz
+  '@mfg/mirror': file:../vendor/mfg-mirror-0.0.0.tgz
+  '@mfg/models': file:../vendor/mfg-models-0.0.0.tgz
+  '@mfg/notify': file:../vendor/mfg-notify-0.0.0.tgz
   '@mfg/pad': file:../vendor/mfg-pad-0.0.0.tgz
   '@mfg/plans': file:../vendor/mfg-plans-0.0.0.tgz
   '@mfg/posts': file:../vendor/mfg-posts-0.0.0.tgz
   '@mfg/realtime': file:../vendor/mfg-realtime-0.0.0.tgz
   '@mfg/registry': file:../vendor/mfg-registry-0.0.0.tgz
+  '@mfg/reputation': file:../vendor/mfg-reputation-0.0.0.tgz
   '@mfg/resources': file:../vendor/mfg-resources-0.1.0.tgz
   '@mfg/results': file:../vendor/mfg-results-0.0.0.tgz
   '@mfg/rollback': file:../vendor/mfg-rollback-0.0.0.tgz
@@ -199,7 +206,7 @@ importers:
     dependencies:
       '@mfg/game-deploy':
         specifier: file:../vendor/mfg-game-deploy-0.0.0.tgz
-        version: file:../vendor/mfg-game-deploy-0.0.0.tgz(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        version: file:../vendor/mfg-game-deploy-0.0.0.tgz(react@19.3.1)
 
 packages:
 
@@ -219,19 +226,27 @@ packages:
     resolution: {integrity: sha512-HpCo8tmWzLVad5s2d19EhAz5zqrrQ6s69qd6moPMQvkOuSwDT1YgRfWSVuc4ennqrgv3OHppiOGMQ7oC13yIww==}
 
   '@mfg/achievements@file:../vendor/mfg-achievements-0.0.0.tgz':
-    resolution: {integrity: sha512-gOnPqzKNwt7O1ex2qccZEuEK4VKtdwf3JXE4Vt40mpy+4TsjDRUaQpXcPcjnKyafrdmWjP5oV9d0Ac9Y+Rl8dw==, tarball: file:../vendor/mfg-achievements-0.0.0.tgz}
+    resolution: {integrity: sha512-W+yUko63vffu4wVBeCHZKAGMrGU2caBiHcL42ZCPOSHdQAHlsDu/7gxxIO7gaTd6I2cThW1WB08PvgN3mv5Bew==, tarball: file:../vendor/mfg-achievements-0.0.0.tgz}
+    version: 0.0.0
+
+  '@mfg/age-rating@file:../vendor/mfg-age-rating-0.0.0.tgz':
+    resolution: {integrity: sha512-dGXMGbj3izMt3KoLgcnepJeSUiEadxII8FSb0lNWqf8uuAYvcztbGCLBIbLej39MnGQlPhmenXLHbP8CUHHh0Q==, tarball: file:../vendor/mfg-age-rating-0.0.0.tgz}
     version: 0.0.0
 
   '@mfg/ai@file:../vendor/mfg-ai-0.0.0.tgz':
-    resolution: {integrity: sha512-aksp3X9D5VNQ1Y5/ZX1S9HeerbgzFFB9diSNxTnNAZcqut+ek3V7pZDbft3kLzARJkQDEzUIwSsRJwCTwz3k6w==, tarball: file:../vendor/mfg-ai-0.0.0.tgz}
+    resolution: {integrity: sha512-97clTeie18F7jceKLPJdKCrd3u9SJaSCIXCbiAufP7L/7DRO2TO4FJV+BMS2DcG99fxRKk5KOSlIARj3AGJS+Q==, tarball: file:../vendor/mfg-ai-0.0.0.tgz}
     version: 0.0.0
 
   '@mfg/analytics@file:../vendor/mfg-analytics-0.0.0.tgz':
-    resolution: {integrity: sha512-rIoHsl6H7cdYJxWo2QjOOu88ucR0NDOwDaKD0d6OgM2DLdpTsOad9tABFUoUQQkgDTysXDQYco5us0LeDn/DCw==, tarball: file:../vendor/mfg-analytics-0.0.0.tgz}
+    resolution: {integrity: sha512-2Q3J38V9eGG3VgRXnhzACyOhCrlpWTt2hzJ8dmmrPR6pzTiVfezB9wnxP/svZ000ebVeozuiPip7jKVpCuyRnA==, tarball: file:../vendor/mfg-analytics-0.0.0.tgz}
+    version: 0.0.0
+
+  '@mfg/audio@file:../vendor/mfg-audio-0.0.0.tgz':
+    resolution: {integrity: sha512-V3ECcNsltPSKYk6fh2rusZdKKF+xucohuzzO+2ps44keCx8uo2tVSYmvAhOk5sai89V2h2FvECJpWYl04nXtjA==, tarball: file:../vendor/mfg-audio-0.0.0.tgz}
     version: 0.0.0
 
   '@mfg/character@file:../vendor/mfg-character-0.0.0.tgz':
-    resolution: {integrity: sha512-GfUOX8yjeL8JQ0CyK9gabbq5BN2IQdxyZ88p6Vw/SnlO/pcsSbcLqGtwqIE4WzeyCWczhhAKNyCwmVWRVvYnzA==, tarball: file:../vendor/mfg-character-0.0.0.tgz}
+    resolution: {integrity: sha512-vKkfeiLutY2ehJOncebg+itOGbnvJpAWEIMVS/V/cyXE2DEhZ4lvpfDo739lZPr8z6N2z36D8Nfb2W4fx9PsCQ==, tarball: file:../vendor/mfg-character-0.0.0.tgz}
     version: 0.0.0
     peerDependencies:
       react: 19.3.1
@@ -242,65 +257,93 @@ packages:
       three:
         optional: true
 
+  '@mfg/feedback@file:../vendor/mfg-feedback-0.0.0.tgz':
+    resolution: {integrity: sha512-IrpmRI3gZzv2PenRzZNHRfFpg2xJ0nq/82EsLd2DXrx+3ujyBL2kx1GVvthRe7UN4+4XaLSnQoq7F2z3EiyMPg==, tarball: file:../vendor/mfg-feedback-0.0.0.tgz}
+    version: 0.0.0
+
   '@mfg/game-deploy@file:../vendor/mfg-game-deploy-0.0.0.tgz':
-    resolution: {integrity: sha512-wSR60kKJr5/vu/aT1S/J698SNct+Z+kouSPMjHDDCmg8AYxRUaYfEAbAs0e1zRlM4gAW0SP+GngcUZ6kVO0jkg==, tarball: file:../vendor/mfg-game-deploy-0.0.0.tgz}
+    resolution: {integrity: sha512-OkW4cjYra9AXZJWR9wu/YfrclSvHj0NoP2WAUA+suRMdCA86A+HbY+upsW3y6TbvWOHxc4TA/Eqd5EOlJZOuHA==, tarball: file:../vendor/mfg-game-deploy-0.0.0.tgz}
     version: 0.0.0
     hasBin: true
 
   '@mfg/identity@file:../vendor/mfg-identity-0.0.0.tgz':
-    resolution: {integrity: sha512-uL8l/1Hs/GqazGTvaVzuceOabeqkYTS8ktSjxmimacz9YeDF0ifLnY9gxc+QReWnw76jNzDUNCwEO7tCdXhkHA==, tarball: file:../vendor/mfg-identity-0.0.0.tgz}
+    resolution: {integrity: sha512-AFNbWvb9ppBBcY81sbYWQmYaVysYhLUv7+luZyTFiaJjbKPtjd48Vs9Bgfna4MJanh72PgVXWc+KZyg+FJT/aA==, tarball: file:../vendor/mfg-identity-0.0.0.tgz}
     version: 0.0.0
 
   '@mfg/input@file:../vendor/mfg-input-0.0.0.tgz':
-    resolution: {integrity: sha512-BKTOGQ4S+p6cKmJmC45msZu6TvroQ/8rUK6/7VrPtGaRfXsWsaI9GHkOo+dIX58P/8bCE9mffJ2y1CDXRc5n6Q==, tarball: file:../vendor/mfg-input-0.0.0.tgz}
+    resolution: {integrity: sha512-YIesAlE57JmNnDtxYg6/YNVa4ndoc35Qzm0TVxdnU/euvsCPD92yyO5K/MgH8K23F/lmLRML5JkqMLipMnktTg==, tarball: file:../vendor/mfg-input-0.0.0.tgz}
     version: 0.0.0
 
   '@mfg/leaderboards@file:../vendor/mfg-leaderboards-0.0.0.tgz':
-    resolution: {integrity: sha512-8bswT0ABDRybOiYuDIiyLsZfVtfFWDDLxT5BGEDLTEKvL1EOFmThdXQSfCcIkWWkppe7+r0Sj7o9U4wM5sRz4Q==, tarball: file:../vendor/mfg-leaderboards-0.0.0.tgz}
+    resolution: {integrity: sha512-JJNqq09rK+Okp1mdxPhtmJkMdyyIY5NgCMSicLyd9YvJpbhNEEnEDGGRsrbWK2zvfQy+KXiOhjd2CgkPPMPwPA==, tarball: file:../vendor/mfg-leaderboards-0.0.0.tgz}
     version: 0.0.0
 
   '@mfg/loot@file:../vendor/mfg-loot-0.0.0.tgz':
-    resolution: {integrity: sha512-Qeke3DNgMijBqn1hKqINSKb444eIGqQXl7iUSAxWJNb6iBYEjnmqrgB4L34dVGeKBjI+S0mfoLm/K8wM0Q63aA==, tarball: file:../vendor/mfg-loot-0.0.0.tgz}
+    resolution: {integrity: sha512-5g9hbbQw4LfPteCBivzz7VcpYyEHhuVSgzRpwqRgMoi1NhZUYwClqx33O4rB3ijEYo/9NbNAU4CXiLzUWHNoag==, tarball: file:../vendor/mfg-loot-0.0.0.tgz}
     version: 0.0.0
 
   '@mfg/lore@file:../vendor/mfg-lore-0.0.0.tgz':
-    resolution: {integrity: sha512-2PIftN8CMtEQNEdR1MhpwYyEeEIvP8wPCRnDJukAbMafM1lKdqG99K7a6v8ZlwdD4LAdS0nGOyPzxkMt/wGSYQ==, tarball: file:../vendor/mfg-lore-0.0.0.tgz}
+    resolution: {integrity: sha512-5doPJB0CMW5fN6TR7JQrx92mqVlBPB+9WK2eQNl3r4k9e7N00laXDMD4sHnKK29N1yqmlaM1RvwKxyEgtse8xg==, tarball: file:../vendor/mfg-lore-0.0.0.tgz}
     version: 0.0.0
 
   '@mfg/marketplace@file:../vendor/mfg-marketplace-0.0.0.tgz':
-    resolution: {integrity: sha512-MuZtGfVu32+sVXzjG2cEEvy4MBtutCyQ7JBH5uVPHVA+HtQVhTd7AB/Cg6fadoYLT1OOQaOzgwD3LS6Fz9QiQw==, tarball: file:../vendor/mfg-marketplace-0.0.0.tgz}
+    resolution: {integrity: sha512-TkJ/RzjGywqQOF87hh1cvjaLIeDLJ4EYw4O5DAYoiF18k6b+95BZa+7hqcKzIqAkmePA1sgZwXGaD+kX5S6sAw==, tarball: file:../vendor/mfg-marketplace-0.0.0.tgz}
+    version: 0.0.0
+
+  '@mfg/match@file:../vendor/mfg-match-0.0.0.tgz':
+    resolution: {integrity: sha512-NrpX3L50INFCV9d+8c80bNaCKG8PbocvoJbsm+1aXOM2N8PjtSyrroInEHdBxP0L3PNGbOKnAc+m5mQRTGJuQQ==, tarball: file:../vendor/mfg-match-0.0.0.tgz}
+    version: 0.0.0
+
+  '@mfg/matchmaking@file:../vendor/mfg-matchmaking-0.0.0.tgz':
+    resolution: {integrity: sha512-wna56AmSugnW3fJx/4OYqTotmrHZ5v4bHv3PmWATQ0XVN+jgtxidq3jrdhDvQux2O7vlPJcihOqUk0vS/dZzgQ==, tarball: file:../vendor/mfg-matchmaking-0.0.0.tgz}
+    version: 0.0.0
+
+  '@mfg/mirror@file:../vendor/mfg-mirror-0.0.0.tgz':
+    resolution: {integrity: sha512-CvLHCzjCt+FqyCv90SE5ZiVHxRggle/k634L7AQUcCdRoXbXAM/nKSNtYRN9CtHUn8RjndAzqdm+PJ27EPCDtA==, tarball: file:../vendor/mfg-mirror-0.0.0.tgz}
+    version: 0.0.0
+
+  '@mfg/models@file:../vendor/mfg-models-0.0.0.tgz':
+    resolution: {integrity: sha512-hHqJnMcsGMsgiPLYIadMqL4q14bEbhF2yhQxYHghWEWtRTttID4qqPov7nLEEXhOQZTDO1k133ooBjCYpuO5ug==, tarball: file:../vendor/mfg-models-0.0.0.tgz}
+    version: 0.0.0
+
+  '@mfg/notify@file:../vendor/mfg-notify-0.0.0.tgz':
+    resolution: {integrity: sha512-JPleKtQrCwhV6rk4EMZonCXpHZSGVKYYxafXVRd0DGtCokbjdgeZ6qL29D0+sEmX0bBpoE7ybk6GHcvcOR9UXQ==, tarball: file:../vendor/mfg-notify-0.0.0.tgz}
     version: 0.0.0
 
   '@mfg/plans@file:../vendor/mfg-plans-0.0.0.tgz':
-    resolution: {integrity: sha512-M7RNFNSQLzfLM4wlXi/erInR7yUEbDfdU7R44cD0eVrBfQrrWQ1UKrfJJWIm/6HhsOwhHR+xFLGJ0j1bAfgRcw==, tarball: file:../vendor/mfg-plans-0.0.0.tgz}
+    resolution: {integrity: sha512-FaG8uK6onc7ZI1uaBbBl6Nf1kd8hFBSU9LgDXrXfIRJbi4ddq7FQ4bU1rR8cElMMds6VE0E+bzy1a4vureDi+A==, tarball: file:../vendor/mfg-plans-0.0.0.tgz}
     version: 0.0.0
 
   '@mfg/posts@file:../vendor/mfg-posts-0.0.0.tgz':
-    resolution: {integrity: sha512-qhAy42EoqKVsiTBnnLIvqSWC6YmmRfli8uJ8+n4HKsgfcx6P8MiBlpFkCXDNW45Xg4sQJFeu6W5UI/ZcmQcSNQ==, tarball: file:../vendor/mfg-posts-0.0.0.tgz}
+    resolution: {integrity: sha512-qoGduAShty20xf/gaP8BT4Q4eyYLCuV+4UOfvVxIXJFUisoJq/TNS1++BQOHXSIGqa/j8IHjoyqBNhFmhxdPQw==, tarball: file:../vendor/mfg-posts-0.0.0.tgz}
     version: 0.0.0
 
   '@mfg/realtime@file:../vendor/mfg-realtime-0.0.0.tgz':
-    resolution: {integrity: sha512-OxMrFcSwT5kj3b/s1F7sCkq95TAT8gUMmvP2HOHCajnn4cxqZpmsvoqW1kzWRKTtNbTJFd/47PmdIHaDJkBtVw==, tarball: file:../vendor/mfg-realtime-0.0.0.tgz}
+    resolution: {integrity: sha512-OdEPncN2wg82liIqlwb0KAHuZQSHPE/HidGvGWejtJ5sssf+E7v9SYoN/FQJwSNcA7WNfsFPx6X2xFoVEDsEHw==, tarball: file:../vendor/mfg-realtime-0.0.0.tgz}
     version: 0.0.0
 
   '@mfg/registry@file:../vendor/mfg-registry-0.0.0.tgz':
-    resolution: {integrity: sha512-c4luUzTW65HKqVdEgz1ZW2csmX8nsuDKBlv+rDrlikUDXj7uh5pOMtEhBhyzwMPUsKPEo4uWcAQgxz9hWhn2ZQ==, tarball: file:../vendor/mfg-registry-0.0.0.tgz}
+    resolution: {integrity: sha512-6MOys/IU3+tOKdU9uafR3fQ5dY41ZCGU9FVmrHBoEsRfSVzDjH6UV/qi6bueOD/VJx586QT40jyj3ORLrzirNA==, tarball: file:../vendor/mfg-registry-0.0.0.tgz}
+    version: 0.0.0
+
+  '@mfg/reputation@file:../vendor/mfg-reputation-0.0.0.tgz':
+    resolution: {integrity: sha512-b09h8VoSGNM7za6FQqtmASeW4M8n2tH0AybJRniyJUJDTqlJq3Sx1v8IOAbrQq72jv15/IeIFBwgV16QGMyi8Q==, tarball: file:../vendor/mfg-reputation-0.0.0.tgz}
     version: 0.0.0
 
   '@mfg/resources@file:../vendor/mfg-resources-0.1.0.tgz':
-    resolution: {integrity: sha512-byCr35uo64icevoZj7h+Et5q83j/vC2joaFdVGEjHyogqEjvFDZwd1R4wnwOzlQMjj86rQEly0qknDWKd+i9HA==, tarball: file:../vendor/mfg-resources-0.1.0.tgz}
+    resolution: {integrity: sha512-9dME31O2okgXyDdv5eU5F4j0nQRxW8AiwUaGjk87S8Q3nO+0YtDF0y5jNzbJ5ZTu/NiX4V0jSCdHmXIwJkwT7A==, tarball: file:../vendor/mfg-resources-0.1.0.tgz}
     version: 0.1.0
 
   '@mfg/results@file:../vendor/mfg-results-0.0.0.tgz':
-    resolution: {integrity: sha512-Rd7iFzvekVK22EQCzdZNN+iZ6sMBGUfLP2uTSHrOQ5nCDGYrtcvZOU6UZrOiYWUa0fPY3pC1RlV8i/KQ+pIiow==, tarball: file:../vendor/mfg-results-0.0.0.tgz}
+    resolution: {integrity: sha512-r5uFDOnldMN7knY19NkVFH1ujrTOYcC+5i4Iose8EXjyh78wrxl6qDV0RzYIibW7UvD+BL0GiwNN5X14vEhnuw==, tarball: file:../vendor/mfg-results-0.0.0.tgz}
     version: 0.0.0
 
   '@mfg/rollback@file:../vendor/mfg-rollback-0.0.0.tgz':
-    resolution: {integrity: sha512-RhtZalgOv3DI7NuGwHADmmyPilrB0NPOr5+fh6bM5cjXKh16g8bQGbGUrwIDKL6CWfMWbV3DrSi6K5pejF5PLg==, tarball: file:../vendor/mfg-rollback-0.0.0.tgz}
+    resolution: {integrity: sha512-6KVRFjVfEJtkrpvPr7/jD2Cs4f5HqYD/Mgb9slN7gPiIW0ymIHs4qV5DFBWtMBUGUHZGB3coxIX2qHl/wH9oJQ==, tarball: file:../vendor/mfg-rollback-0.0.0.tgz}
     version: 0.0.0
 
   '@mfg/sdk@file:../vendor/mfg-sdk-0.0.0.tgz':
-    resolution: {integrity: sha512-4lVRaD9YAcpqM/RUcsFGrx7QgX8xDGbeoSPdAiSkh2hF+NPMufb+8dVmdERid4laTnwdeRRfUcIr6g9m0EA6ZQ==, tarball: file:../vendor/mfg-sdk-0.0.0.tgz}
+    resolution: {integrity: sha512-qUTDKL4TScmV9WcdGgLn1MC+7rJzsQUuxjIURVNvOf0j5qvVmkSkP4/XWskREz8X7W1tMuF9ZSzW9Q2wAWIfXw==, tarball: file:../vendor/mfg-sdk-0.0.0.tgz}
     version: 0.0.0
     peerDependencies:
       vite: 8.3.5
@@ -309,27 +352,27 @@ packages:
         optional: true
 
   '@mfg/settings@file:../vendor/mfg-settings-0.0.0.tgz':
-    resolution: {integrity: sha512-pNrY1pBSNxU16AhJyaMm0Scdq10r2mbhiWug5P6mfKqC/EXgacT8c1eqVHB9QvuOKt8Wzm86dqmd87WBJdg8ZQ==, tarball: file:../vendor/mfg-settings-0.0.0.tgz}
+    resolution: {integrity: sha512-m2qWg1t8wZIk1oi2IHvvP9jODsy9tasBGkHCsh1P6cc09YTnb8gUcXhI9uCBVNu/VGNDgw17k+psEm/tTX1heQ==, tarball: file:../vendor/mfg-settings-0.0.0.tgz}
     version: 0.0.0
 
   '@mfg/sim@file:../vendor/mfg-sim-0.0.0.tgz':
-    resolution: {integrity: sha512-Nl55isRAZTVN8y2t/Ef3Gnz7YEx8sW0brk8pVyfndfIJ+rwxRjdAfnuVgNiS09KSLGQ8fsKtsWz9ExE/p+6ABw==, tarball: file:../vendor/mfg-sim-0.0.0.tgz}
+    resolution: {integrity: sha512-VQJAgmd/32VIT0grrLOeX4YBXOdD0I03BliWkp8Z6TY2l7ZuN61bqrls3pR89fHARC5g8xELOOjI3Rm/4NwMYw==, tarball: file:../vendor/mfg-sim-0.0.0.tgz}
     version: 0.0.0
 
   '@mfg/social@file:../vendor/mfg-social-0.0.0.tgz':
-    resolution: {integrity: sha512-h9YzcBtXhJDYt1XkU6WCCEYDS+Bk2XCk4yQ5NRWn58ivCs8uENqkd74Di7RS+GiZsz7PZuJjavS3bbc5p0jJCA==, tarball: file:../vendor/mfg-social-0.0.0.tgz}
+    resolution: {integrity: sha512-fGaVDvTEXcriiaL2q+uFowsHxnnjLn3UDJWhKLSHSXmqsHIqimjeK+fhaVIl5MPGKbTDJZnYANo85skH/e+PKg==, tarball: file:../vendor/mfg-social-0.0.0.tgz}
     version: 0.0.0
 
   '@mfg/tuning@file:../vendor/mfg-tuning-0.0.0.tgz':
-    resolution: {integrity: sha512-FsQNx5JX4QPcFzuBtjE15CN1jmwPzdDpu65D3XfnXuSLWJbl1mVQX8e1wjl/w6y9cx9ncuYfPwsJkHp+GKISuw==, tarball: file:../vendor/mfg-tuning-0.0.0.tgz}
+    resolution: {integrity: sha512-8WVtr6XIoQxw0gIwJGEHFh3lgoBbPxsqaAOwzYROrwxwYvqDgWsWBEfAkE3hqT6CVyN3X1/VN/FcM3hQQVbQrA==, tarball: file:../vendor/mfg-tuning-0.0.0.tgz}
     version: 0.0.0
 
   '@mfg/ui@file:../vendor/mfg-ui-0.0.0.tgz':
-    resolution: {integrity: sha512-YLFkSj6uTRvZsj8Eq0EgB6T9fL5qpIzQYAu+FxHf1SiHY5MwvOAcOKvWoZKUJxUEljg4ybno3HJGOZyKDcLd/w==, tarball: file:../vendor/mfg-ui-0.0.0.tgz}
+    resolution: {integrity: sha512-9vI17Chtwfbx0KW0yzfcR063SAE0lAkQ8MDg/MpexQJc9h0mT77WS/ipchRUgfFez8TsucCJ9va5f0ZrIvosng==, tarball: file:../vendor/mfg-ui-0.0.0.tgz}
     version: 0.0.0
 
   '@mfg/voice@file:../vendor/mfg-voice-0.0.0.tgz':
-    resolution: {integrity: sha512-H4y64CZySfh7dUADALfO93Ka0ji9jF74qQDzPG57cH9txYukZoLpfPVWORGNT7AkYbtQAgs7KMr1CAXvY4+7xQ==, tarball: file:../vendor/mfg-voice-0.0.0.tgz}
+    resolution: {integrity: sha512-9tJcRyyD64SLxL3/bdg29w9RQhn1p3UACuLIIA2hkWOwe6WXjv6zz9OguTAWqN6znsY5jg4iURHqz0q+owAxVQ==, tarball: file:../vendor/mfg-voice-0.0.0.tgz}
     version: 0.0.0
 
   '@radix-ui/number@1.1.3':
@@ -1255,6 +1298,10 @@ snapshots:
       '@mfg/leaderboards': file:../vendor/mfg-leaderboards-0.0.0.tgz
       zod: 4.6.7
 
+  '@mfg/age-rating@file:../vendor/mfg-age-rating-0.0.0.tgz':
+    dependencies:
+      zod: 4.6.7
+
   '@mfg/ai@file:../vendor/mfg-ai-0.0.0.tgz':
     dependencies:
       '@mfg/identity': file:../vendor/mfg-identity-0.0.0.tgz
@@ -1263,31 +1310,39 @@ snapshots:
 
   '@mfg/analytics@file:../vendor/mfg-analytics-0.0.0.tgz':
     dependencies:
+      '@mfg/input': file:../vendor/mfg-input-0.0.0.tgz
       zod: 4.6.7
 
-  '@mfg/character@file:../vendor/mfg-character-0.0.0.tgz(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@mfg/audio@file:../vendor/mfg-audio-0.0.0.tgz':
+    dependencies:
+      '@mfg/settings': file:../vendor/mfg-settings-0.0.0.tgz
+      zod: 4.6.7
+
+  '@mfg/character@file:../vendor/mfg-character-0.0.0.tgz(react@19.3.1)':
     dependencies:
       '@mfg/input': file:../vendor/mfg-input-0.0.0.tgz
-      '@mfg/ui': file:../vendor/mfg-ui-0.0.0.tgz(react-dom@19.3.1(react@19.3.1))
+      '@mfg/ui': file:../vendor/mfg-ui-0.0.0.tgz
       zod: 4.6.7
     optionalDependencies:
       react: 19.3.1
     transitivePeerDependencies:
       - '@types/react'
       - '@types/react-dom'
-      - react-dom
 
-  '@mfg/game-deploy@file:../vendor/mfg-game-deploy-0.0.0.tgz(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@mfg/feedback@file:../vendor/mfg-feedback-0.0.0.tgz':
+    dependencies:
+      zod: 4.6.7
+
+  '@mfg/game-deploy@file:../vendor/mfg-game-deploy-0.0.0.tgz(react@19.3.1)':
     dependencies:
       '@mfg/registry': file:../vendor/mfg-registry-0.0.0.tgz
       '@mfg/resources': file:../vendor/mfg-resources-0.1.0.tgz
-      '@mfg/sdk': file:../vendor/mfg-sdk-0.0.0.tgz(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@mfg/sdk': file:../vendor/mfg-sdk-0.0.0.tgz(react@19.3.1)
       zod: 4.6.7
     transitivePeerDependencies:
       - '@types/react'
       - '@types/react-dom'
       - react
-      - react-dom
       - three
       - vite
 
@@ -1317,6 +1372,31 @@ snapshots:
     dependencies:
       zod: 4.6.7
 
+  '@mfg/match@file:../vendor/mfg-match-0.0.0.tgz':
+    dependencies:
+      '@mfg/realtime': file:../vendor/mfg-realtime-0.0.0.tgz
+      '@mfg/results': file:../vendor/mfg-results-0.0.0.tgz
+      '@mfg/sim': file:../vendor/mfg-sim-0.0.0.tgz
+      zod: 4.6.7
+
+  '@mfg/matchmaking@file:../vendor/mfg-matchmaking-0.0.0.tgz':
+    dependencies:
+      '@mfg/realtime': file:../vendor/mfg-realtime-0.0.0.tgz
+      zod: 4.6.7
+
+  '@mfg/mirror@file:../vendor/mfg-mirror-0.0.0.tgz':
+    dependencies:
+      '@mfg/rollback': file:../vendor/mfg-rollback-0.0.0.tgz
+
+  '@mfg/models@file:../vendor/mfg-models-0.0.0.tgz':
+    dependencies:
+      zod: 4.6.7
+
+  '@mfg/notify@file:../vendor/mfg-notify-0.0.0.tgz':
+    dependencies:
+      '@mfg/realtime': file:../vendor/mfg-realtime-0.0.0.tgz
+      zod: 4.6.7
+
   '@mfg/plans@file:../vendor/mfg-plans-0.0.0.tgz':
     dependencies:
       zod: 4.6.7
@@ -1329,10 +1409,15 @@ snapshots:
     dependencies:
       '@mfg/ai': file:../vendor/mfg-ai-0.0.0.tgz
       '@mfg/analytics': file:../vendor/mfg-analytics-0.0.0.tgz
+      '@mfg/identity': file:../vendor/mfg-identity-0.0.0.tgz
       '@mfg/settings': file:../vendor/mfg-settings-0.0.0.tgz
       zod: 4.6.7
 
   '@mfg/registry@file:../vendor/mfg-registry-0.0.0.tgz':
+    dependencies:
+      zod: 4.6.7
+
+  '@mfg/reputation@file:../vendor/mfg-reputation-0.0.0.tgz':
     dependencies:
       zod: 4.6.7
 
@@ -1344,24 +1429,31 @@ snapshots:
     dependencies:
       '@mfg/achievements': file:../vendor/mfg-achievements-0.0.0.tgz
       '@mfg/realtime': file:../vendor/mfg-realtime-0.0.0.tgz
+      '@mfg/reputation': file:../vendor/mfg-reputation-0.0.0.tgz
       zod: 4.6.7
 
   '@mfg/rollback@file:../vendor/mfg-rollback-0.0.0.tgz':
     dependencies:
       '@mfg/realtime': file:../vendor/mfg-realtime-0.0.0.tgz
 
-  '@mfg/sdk@file:../vendor/mfg-sdk-0.0.0.tgz(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@mfg/sdk@file:../vendor/mfg-sdk-0.0.0.tgz(react@19.3.1)':
     dependencies:
       '@mfg/achievements': file:../vendor/mfg-achievements-0.0.0.tgz
+      '@mfg/age-rating': file:../vendor/mfg-age-rating-0.0.0.tgz
       '@mfg/ai': file:../vendor/mfg-ai-0.0.0.tgz
       '@mfg/analytics': file:../vendor/mfg-analytics-0.0.0.tgz
-      '@mfg/character': file:../vendor/mfg-character-0.0.0.tgz(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      '@mfg/character': file:../vendor/mfg-character-0.0.0.tgz(react@19.3.1)
+      '@mfg/feedback': file:../vendor/mfg-feedback-0.0.0.tgz
       '@mfg/identity': file:../vendor/mfg-identity-0.0.0.tgz
       '@mfg/input': file:../vendor/mfg-input-0.0.0.tgz
       '@mfg/leaderboards': file:../vendor/mfg-leaderboards-0.0.0.tgz
       '@mfg/loot': file:../vendor/mfg-loot-0.0.0.tgz
       '@mfg/lore': file:../vendor/mfg-lore-0.0.0.tgz
       '@mfg/marketplace': file:../vendor/mfg-marketplace-0.0.0.tgz
+      '@mfg/match': file:../vendor/mfg-match-0.0.0.tgz
+      '@mfg/matchmaking': file:../vendor/mfg-matchmaking-0.0.0.tgz
+      '@mfg/models': file:../vendor/mfg-models-0.0.0.tgz
+      '@mfg/notify': file:../vendor/mfg-notify-0.0.0.tgz
       '@mfg/plans': file:../vendor/mfg-plans-0.0.0.tgz
       '@mfg/posts': file:../vendor/mfg-posts-0.0.0.tgz
       '@mfg/realtime': file:../vendor/mfg-realtime-0.0.0.tgz
@@ -1376,7 +1468,6 @@ snapshots:
       - '@types/react'
       - '@types/react-dom'
       - react
-      - react-dom
       - three
 
   '@mfg/settings@file:../vendor/mfg-settings-0.0.0.tgz':
@@ -1395,31 +1486,42 @@ snapshots:
     dependencies:
       zod: 4.6.7
 
-  '@mfg/ui@file:../vendor/mfg-ui-0.0.0.tgz(react-dom@19.3.1(react@19.3.1))':
+  '@mfg/ui@file:../vendor/mfg-ui-0.0.0.tgz':
     dependencies:
       '@mfg/achievements': file:../vendor/mfg-achievements-0.0.0.tgz
+      '@mfg/age-rating': file:../vendor/mfg-age-rating-0.0.0.tgz
       '@mfg/ai': file:../vendor/mfg-ai-0.0.0.tgz
       '@mfg/analytics': file:../vendor/mfg-analytics-0.0.0.tgz
+      '@mfg/audio': file:../vendor/mfg-audio-0.0.0.tgz
+      '@mfg/feedback': file:../vendor/mfg-feedback-0.0.0.tgz
       '@mfg/identity': file:../vendor/mfg-identity-0.0.0.tgz
       '@mfg/input': file:../vendor/mfg-input-0.0.0.tgz
       '@mfg/leaderboards': file:../vendor/mfg-leaderboards-0.0.0.tgz
+      '@mfg/loot': file:../vendor/mfg-loot-0.0.0.tgz
       '@mfg/lore': file:../vendor/mfg-lore-0.0.0.tgz
       '@mfg/marketplace': file:../vendor/mfg-marketplace-0.0.0.tgz
+      '@mfg/matchmaking': file:../vendor/mfg-matchmaking-0.0.0.tgz
+      '@mfg/mirror': file:../vendor/mfg-mirror-0.0.0.tgz
+      '@mfg/models': file:../vendor/mfg-models-0.0.0.tgz
+      '@mfg/notify': file:../vendor/mfg-notify-0.0.0.tgz
       '@mfg/realtime': file:../vendor/mfg-realtime-0.0.0.tgz
+      '@mfg/reputation': file:../vendor/mfg-reputation-0.0.0.tgz
       '@mfg/settings': file:../vendor/mfg-settings-0.0.0.tgz
+      '@mfg/sim': file:../vendor/mfg-sim-0.0.0.tgz
       '@mfg/social': file:../vendor/mfg-social-0.0.0.tgz
       '@mfg/voice': file:../vendor/mfg-voice-0.0.0.tgz
       marked: 18.1.1
       qrcode: 1.5.4
       radix-ui: 1.6.7(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       react: 19.3.1
+      react-dom: 19.3.1(react@19.3.1)
     transitivePeerDependencies:
       - '@types/react'
       - '@types/react-dom'
-      - react-dom
 
   '@mfg/voice@file:../vendor/mfg-voice-0.0.0.tgz':
     dependencies:
+      '@mfg/input': file:../vendor/mfg-input-0.0.0.tgz
       '@mfg/realtime': file:../vendor/mfg-realtime-0.0.0.tgz
       '@mfg/rollback': file:../vendor/mfg-rollback-0.0.0.tgz
       '@mfg/settings': file:../vendor/mfg-settings-0.0.0.tgz
