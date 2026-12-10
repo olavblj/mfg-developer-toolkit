@@ -50,7 +50,7 @@ jobs:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
         with:
           repository: "olavblj/mfg-developer-toolkit"
-          ref: "9d3238f944fa41fcee1af74d25658641a0e46f80"
+          ref: "b52ee9b0ab595e6987d02f921589535a7ffca0a1"
           path: trusted
           persist-credentials: false
       - uses: pnpm/action-setup@b906affcce14559ad1aafd4ab0e942779e9f58b1
