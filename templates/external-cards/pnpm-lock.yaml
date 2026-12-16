@@ -167,20 +167,20 @@ importers:
   .:
     dependencies:
       '@mfg/realtime':
-        specifier: npm:@memefreegames/realtime@0.1.0
-        version: '@memefreegames/realtime@0.1.0'
+        specifier: npm:@memefreegames/realtime@0.2.0
+        version: '@memefreegames/realtime@0.2.0'
       '@mfg/resources':
-        specifier: npm:@memefreegames/resources@0.1.0
-        version: '@memefreegames/resources@0.1.0'
+        specifier: npm:@memefreegames/resources@0.2.0
+        version: '@memefreegames/resources@0.2.0'
       '@mfg/sdk':
-        specifier: npm:@memefreegames/sdk@0.1.0
-        version: '@memefreegames/sdk@0.1.0(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(vite@8.3.5(@types/node@26.6.5))'
+        specifier: npm:@memefreegames/sdk@0.2.0
+        version: '@memefreegames/sdk@0.2.0(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(react@19.3.1)(vite@8.3.5(@types/node@26.6.5))'
       '@mfg/tuning':
-        specifier: npm:@memefreegames/tuning@0.1.0
-        version: '@memefreegames/tuning@0.1.0'
+        specifier: npm:@memefreegames/tuning@0.2.0
+        version: '@memefreegames/tuning@0.2.0'
       '@mfg/ui':
-        specifier: npm:@memefreegames/ui@0.1.0
-        version: '@memefreegames/ui@0.1.0(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(react-dom@19.3.1(react@19.3.1))'
+        specifier: npm:@memefreegames/ui@0.2.0
+        version: '@memefreegames/ui@0.2.0(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)'
       react:
         specifier: 19.3.1
         version: 19.3.1
@@ -233,17 +233,23 @@ packages:
   '@floating-ui/utils@0.2.12':
     resolution: {integrity: sha512-HpCo8tmWzLVad5s2d19EhAz5zqrrQ6s69qd6moPMQvkOuSwDT1YgRfWSVuc4ennqrgv3OHppiOGMQ7oC13yIww==}
 
-  '@memefreegames/achievements@0.1.0':
-    resolution: {integrity: sha512-Zvru6lni54VX8l5cjI2JyZHN7ZIPIVK0Lm0HIMzT9Qtb5yw8XAJDIAd/R6bx36O64bJ4ke4f/KWVt6QAohSF2Q==}
+  '@memefreegames/achievements@0.2.0':
+    resolution: {integrity: sha512-vnkwMQ4Oi7XOP1nT47M+eG5fzT/dMJSLb/h2Tu4l0g94+Lq5YQlzNI7WwTyyeBUIXiaq6R5VkfK0nAzvK24/dA==}
 
-  '@memefreegames/ai@0.1.0':
-    resolution: {integrity: sha512-773Avs4KjQZD/Xp/Leu0YlrT0IHm+ti3wBTPv+WrvKQ3PHvJtbVn+hyfdK/OIQ6KEhC2gH1U6IcBF6lIA8QkTw==}
+  '@memefreegames/age-rating@0.2.0':
+    resolution: {integrity: sha512-fPA6loU2lLbigJ2tCqLCC966oaVrrNC9QUNFqhEOg1vTDPxign45UdEpQA8Nna6XivlTnxGAQ/Uw7T1q0v+eOQ==}
 
-  '@memefreegames/analytics@0.1.0':
-    resolution: {integrity: sha512-a9uGpLjqEYHA8tcgAI/4YZ7/VriKlqEOFrUjfzGzUk7grZhrOmpYAgCGtgcXZuHvxhsYI0VBTbdBW8jXs03ekg==}
+  '@memefreegames/ai@0.2.0':
+    resolution: {integrity: sha512-mJQDW0EX6VLAP7R+ZIIwv0IlwVncX/35X5Er+9uPaynODnTe3ymM24eWicSkIvWoA+uX+PeiSsOsBfo7TqlH7Q==}
 
-  '@memefreegames/character@0.1.0':
-    resolution: {integrity: sha512-F9DYgyIsTxhzXyTla9OJMIbZqecggiU+MdS8PEaSRsEhl4dVyyaUrsrUHpwjXNMLFDG9d4Lq6T8kLNu7I44Cmw==}
+  '@memefreegames/analytics@0.2.0':
+    resolution: {integrity: sha512-BiPxkQFkwHxzh6DMXgdz7vBRyerrAG4S0fGezO0A3wHrH5itSDOWfeWaJDTEuk1FVzunGSbMVHHbnuGqrrJ9Qw==}
+
+  '@memefreegames/audio@0.2.0':
+    resolution: {integrity: sha512-dNsSHsJcPVX59tJLPGLbAEE8tL/jnZbZKtHypQX0JVMk4YVNqvbPrXR75i4PTlWgNicxzMAeP/tS7e9n+Eaqwg==}
+
+  '@memefreegames/character@0.2.0':
+    resolution: {integrity: sha512-UxrMXMfft0IqCWsg74HGCwMYimTXy3MgBL75myhnGS+/32gh0SlLx8LIUJOIvOxUfxkpvbadhS0xoXWCHJgUoQ==}
     peerDependencies:
       react: 19.3.1
       three: 0.186.0
@@ -253,67 +259,88 @@ packages:
       three:
         optional: true
 
-  '@memefreegames/identity@0.1.0':
-    resolution: {integrity: sha512-j/Djwt1/I/dqqlnMIFnObRRo1e6IND664POp9XEF/lHNjXYIn0SmdL+MDxxuB3Js5b2FKPWgH0SgYbrICli5tg==}
+  '@memefreegames/feedback@0.2.0':
+    resolution: {integrity: sha512-isi1zU3QMkLOoUfTXd++UfFVrQ+4DiMOWDz/CvwzumVxgOdmeDCV6NCQykpgVEf09rp9DttjuqsMbRYWyE1Kdg==}
 
-  '@memefreegames/input@0.1.0':
-    resolution: {integrity: sha512-YnFYB8lS2jnur38g4+Ph8tfHzN/KmRoq8bsaQ2RFrtp1eZcijePKKWs0kEW/NG9pY+cfxWAFRUmkO/UeVueDtg==}
+  '@memefreegames/identity@0.2.0':
+    resolution: {integrity: sha512-1Pex16zLeIHU4KlwT5wUqJolcxOALZmiuMl/7oMPgR1jFLMnXJhnp0Mvx1cnR0t6pJEwcEFd3AXpCkgAqqokEw==}
 
-  '@memefreegames/leaderboards@0.1.0':
-    resolution: {integrity: sha512-/mZ1gnqD+1CpqjUwYtG62vRLN8pk/9ZS7JXggoeWgRwwrItnkwS6HMSpXAggeY1XVn92+JX+Rp9WHYe9qgJSGg==}
+  '@memefreegames/input@0.2.0':
+    resolution: {integrity: sha512-YJJPRGlh7j/x5+UwfICaV4bD17bHdbdafJfCsQnS5ZO6FjLTYuHPySUGbZeFORCDA9RRfHP7bIrkHPlNY44HGg==}
 
-  '@memefreegames/loot@0.1.0':
-    resolution: {integrity: sha512-3StPYSgzuGS3XtfXvPDLEeaKHeb/k/JydQhRGf8RelWRmEDqlpxvLVLu88o3bTzmFSURUdgTfwLmEZ8Cy9ZqDw==}
+  '@memefreegames/leaderboards@0.2.0':
+    resolution: {integrity: sha512-jco22j69wMYxer84OXRaH+kQHmoK2pw83BhfsHF8GqfgeHFdSJ13qhKxaFAmiazzklviX0o85K0XxTxH194bWA==}
 
-  '@memefreegames/lore@0.1.0':
-    resolution: {integrity: sha512-l+wWy6ZmHiE6xNCjVR/1kGA5OXMdKDrWLnrNEx9FzF0xjeASBZileybLL5FFAwTu9c3GyPMT+UxZsAqOmQQdJg==}
+  '@memefreegames/loot@0.2.0':
+    resolution: {integrity: sha512-wtMbDNxOkKbRjAik6DmQrGZwIYfIFF/GkMAXw9AvzKDJCouf1bKGMQFjUjmmRBJe3qshrAHSSh7NRfJhmgemQA==}
 
-  '@memefreegames/marketplace@0.1.0':
-    resolution: {integrity: sha512-CMdIZWPi25bx25XfnnPEPs8XHFluPV2KsXASJQGRnjovgEhzQlcCLeG7+fkYRbgezevTbHGY5fwSz5uz2GiTHw==}
+  '@memefreegames/lore@0.2.0':
+    resolution: {integrity: sha512-TRxJ6NaIiWmGDvkX62qAcWrQ4tLPtchnfnYVaY1gnBo/3B28VXd2JQD1m8EQ5qtWLrU2le1xcl0m9g8l2Gd3QA==}
 
-  '@memefreegames/plans@0.1.0':
-    resolution: {integrity: sha512-FAxriQtvdXAZcqOhHMP17FGAJbYpTevJCs3KrWcihCzP8wRbSDf2aoKIaBcMtbm10EfZLHoTDCzn0XVLLLHTqg==}
+  '@memefreegames/marketplace@0.2.0':
+    resolution: {integrity: sha512-mbQ3vbq6BUm6W3Z/DH0hxKWLDn31amsrSf7+KjnLQYLcCC/x81G56gn9FRKe09QCBlMu7vQDNGItRUV7tjjAqQ==}
 
-  '@memefreegames/posts@0.1.0':
-    resolution: {integrity: sha512-o4F6AMZb0q1QH1iJ5TtIFT9kkXRH0ecqeGJT7+XwcE3kPSSIE6wLf+myZhFUCTlDFnd2SM7kA5fmG97MxkMC6Q==}
+  '@memefreegames/match@0.2.0':
+    resolution: {integrity: sha512-shcNJdq+kd8OYc22DLhzbWFVW7Idlp2iZJnnkhdPkL8xsg1vAagSWAKnFWKg9wwUWKuV7eDXA8tj8NBLmr1lEQ==}
 
-  '@memefreegames/realtime@0.1.0':
-    resolution: {integrity: sha512-/elUqGYz9l/cVO6HmFHG7bKxj67YcYQTT/Z5Lf+1qBcKl1zL96tkDlLjdjwoCFmQcrju7zM5vwcJcMqBb05E0Q==}
+  '@memefreegames/matchmaking@0.2.0':
+    resolution: {integrity: sha512-HfoEd3xr6lcy885TGwddlCigA8CQhRMTl96negLMqajru3fdM7+M5U42Spa/maxE4bTeXwUF+eC6u0h5xykW+Q==}
 
-  '@memefreegames/resources@0.1.0':
-    resolution: {integrity: sha512-XnuxDTUojaglcynfwfX1yRodxv1jy+2sFMEl/Q5MeY63jAmpXNXA/aQLDBfbz7zo8J4kgRO1ZCzb3thC0FMlzw==}
+  '@memefreegames/mirror@0.2.0':
+    resolution: {integrity: sha512-W76MRZtX4nIlrHk3dpshaLNhRKz46mKd46wk68tpt72+NRBjA8unmgyPLPTlWwntZDJgbfx1kC6bXTz4W/Fvow==}
 
-  '@memefreegames/results@0.1.0':
-    resolution: {integrity: sha512-u5OXp9DS6XB+SVdcidV4m9jpyzr2iGdyslnf6WmPI6TmLmBWImeaIdWXi8Qq+oDCV3xIiklt7vrEN+t+nP28kA==}
+  '@memefreegames/models@0.2.0':
+    resolution: {integrity: sha512-dZbL5isV1idtN5S0uPn8Z2ukESgzGf0B3cQaV346SZo4PGPmo+XWdqwNAb4GDlXpfCJEuND+ZhFmMxNbPEWWzg==}
 
-  '@memefreegames/rollback@0.1.0':
-    resolution: {integrity: sha512-lLTQxmDfrV3WzvKU+pqRbOKgxP9hoDizkr1RpZ8AP7uurIj8rPJ+Gtld4Wb1M6l1mbMkhlWS+/osWtR/w0vBsw==}
+  '@memefreegames/notify@0.2.0':
+    resolution: {integrity: sha512-u2kVERWWIeZserVdC1plNj1hSb9Vksu9ouYJWk9EJaFWRBmK8LVvglt2R40PsOGEhZPA4U7enllCX8pTf/TWCw==}
 
-  '@memefreegames/sdk@0.1.0':
-    resolution: {integrity: sha512-pbh8ZX7E2WOYoszcFz78h9Koe8f6XfS5/ZE4/BDWUdkIeiSoexnuhhOhl+b+41xXtIwFbfOtcTFC+7oRbrXx0Q==}
+  '@memefreegames/plans@0.2.0':
+    resolution: {integrity: sha512-9SLWdcqiw0AJOcnIVUxRRr8wGesj4HklULbtvWVeCXcJYAwQSfj3nhIRtnb0xf18c7U6LCG8dxg67wjJTXtB0g==}
+
+  '@memefreegames/posts@0.2.0':
+    resolution: {integrity: sha512-jTU5eAk9yqqYdIDfKftsNval7whlLDEyhTAiD/g7L9sl0qmcUUJiGM4rr0PolOSFHMyAt2rmR/izNXs7O+3ZAA==}
+
+  '@memefreegames/realtime@0.2.0':
+    resolution: {integrity: sha512-SJjG0H32KKbU8nbVKhU0zjJi1yWAVcGKR86lw4fTTJ36neKXkCdjodHNwU+UMlA6RzHV2IY8brI5vTLGiJA3xQ==}
+
+  '@memefreegames/reputation@0.2.0':
+    resolution: {integrity: sha512-ksg9k9BM3ImtfD8Q1Dm3oPniZzREj05n9Xgz5DQ5ImQ4LTc4hyaXWPCYb44gHkwHJl8PR11ZkYKmmAv/2QAtRQ==}
+
+  '@memefreegames/resources@0.2.0':
+    resolution: {integrity: sha512-MCfMqrD2ucJSPUUqSPFlxF8blmpkkpkMOuNIXqsz1u0QWxsl1mhuZKUqx7NC0VSlC8ZO+3VmsbZyeXXg7VYWrg==}
+
+  '@memefreegames/results@0.2.0':
+    resolution: {integrity: sha512-RfZd0TGUamakHTB3bJwzcVOFEJwbXFvjwuvKnlFHS5Md+TUaVdvOcrsmQG9w8MV6SZQl7cRoGtIMZQbgnvMbNQ==}
+
+  '@memefreegames/rollback@0.2.0':
+    resolution: {integrity: sha512-GL+3JprqNlI/GbK38UB/o2dD9TGSUrumOUvyjNJaDB/7HuYGlHEZYHAsNILisoBzC75mSmILmK+xmtm6pa1oOA==}
+
+  '@memefreegames/sdk@0.2.0':
+    resolution: {integrity: sha512-IMEFd38aVtOjqnbJXRAc8vpDVDoQL4BHCZwDF4PXYlbG5VELmkg5e6snMoee33tBnOPLNwy5MXDqgritQv3KrQ==}
     peerDependencies:
       vite: 8.3.5
     peerDependenciesMeta:
       vite:
         optional: true
 
-  '@memefreegames/settings@0.1.0':
-    resolution: {integrity: sha512-nKPNyAjn1EVpza9Bww/ZFbQsMjhwv902L2SC2hn6l35IGAfVLrN1GsX7yzdrtd/Oglj30k/fNCLREhTbe5oa6A==}
+  '@memefreegames/settings@0.2.0':
+    resolution: {integrity: sha512-ydnEV5cydu81KoCSMa0aE364ey/qWXSzowZDp0shCc4Si07LHEgBedl5qDR/CK09XWZM68JfD7u5NLs+49wluA==}
 
-  '@memefreegames/sim@0.1.0':
-    resolution: {integrity: sha512-6x2aiO2FpXzKs3/6XGGpuEd5gPSr7+fHaz8ukhI5ki590PAc7Z858MsVXFrSxgh1H8vI6u5Hbzlqt3HpSs57pg==}
+  '@memefreegames/sim@0.2.0':
+    resolution: {integrity: sha512-EBaG7OSpB+O2YpA/HQZ8cWogAu48jb+iristSr5ydk5/HsT9yIRzFh5OjFVSGxT6HNEqcs8SpPvfreYO+5gx4w==}
 
-  '@memefreegames/social@0.1.0':
-    resolution: {integrity: sha512-0dTnF6YD2JUz9161OjzsTKXcElSI3At/wy6gKT/bLZjNFdHjZLtUj757jo5Cg10xs3MAsZYj5jFu6gQ+JF3yFw==}
+  '@memefreegames/social@0.2.0':
+    resolution: {integrity: sha512-VljnVPdic5T5d54vLN6sRvj4eWcVSIXVAF0ExrExpzmd4E3QrszStR+Vyq9WI48X262LO1xXYwEwvf3izXAjoQ==}
 
-  '@memefreegames/tuning@0.1.0':
-    resolution: {integrity: sha512-L7+Ea60zhCjaCIFc/+npZ/DjLfyGjnaRqre3/LJx8+mPqB/LxJYHuX7ZvUjpz7PE8tv3rB7vCDpT3DLBaQPrAQ==}
+  '@memefreegames/tuning@0.2.0':
+    resolution: {integrity: sha512-64VGd4zGs2m1WjdOSxqGb9TZA3lyq/aUkU1u2gBAwMakyPGmEYXOUUbxUKtg8i+0KKq64H4e9SGMi3k1BbgxJw==}
 
-  '@memefreegames/ui@0.1.0':
-    resolution: {integrity: sha512-N8cc/ucJ94S9pNUccUYSSlUQmhZBq+oTYq2iTSj1K7OonFiMEC78Y1qVOAaIHDQWDHwfA0yapqA0W3NvGctWBA==}
+  '@memefreegames/ui@0.2.0':
+    resolution: {integrity: sha512-FK1kO3Ow4BjZyJXkjoRFzg/VRZC59zBlJFTuoj9lCRBwhhjM3PVQm9p0ZaVRtzx9Muw6km9dPz+JCOwY88GbQg==}
 
-  '@memefreegames/voice@0.1.0':
-    resolution: {integrity: sha512-Ovnj0Wr4HyCzAxaSk0OBL26zGsf9r6lbA2BaTdmK9qI9gZatbamjEFRlFbPmDCwCY2tYD4Ajr6arMhK5zIU6Mw==}
+  '@memefreegames/voice@0.2.0':
+    resolution: {integrity: sha512-BxVvwbdQ8LT0TqZ/YOiS43IfQKUc95fhyGppyRmbGnh0Pr5gmnE8t8p5lEnPIXN4w8EsxHlsRHltfCQxcYQo3Q==}
 
   '@napi-rs/wasm-runtime@1.2.6':
     resolution: {integrity: sha512-mRyDmEw9/fCDXCGfL1sbgIw/GUK0PVxRW4YwgPN61F3LQ+fSyoBFarJVzgGyhF6kRzEQZ0FejDqm4WLXSeqQmw==}
@@ -1688,110 +1715,159 @@ snapshots:
 
   '@floating-ui/utils@0.2.12': {}
 
-  '@memefreegames/achievements@0.1.0':
+  '@memefreegames/achievements@0.2.0':
     dependencies:
-      '@mfg/leaderboards': '@memefreegames/leaderboards@0.1.0'
+      '@mfg/leaderboards': '@memefreegames/leaderboards@0.2.0'
       zod: 4.6.7
 
-  '@memefreegames/ai@0.1.0':
-    dependencies:
-      '@mfg/identity': '@memefreegames/identity@0.1.0'
-      '@mfg/input': '@memefreegames/input@0.1.0'
-      '@mfg/sim': '@memefreegames/sim@0.1.0'
-
-  '@memefreegames/analytics@0.1.0':
+  '@memefreegames/age-rating@0.2.0':
     dependencies:
       zod: 4.6.7
 
-  '@memefreegames/character@0.1.0(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@memefreegames/ai@0.2.0':
     dependencies:
-      '@mfg/input': '@memefreegames/input@0.1.0'
-      '@mfg/ui': '@memefreegames/ui@0.1.0(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(react-dom@19.3.1(react@19.3.1))'
+      '@mfg/identity': '@memefreegames/identity@0.2.0'
+      '@mfg/input': '@memefreegames/input@0.2.0'
+      '@mfg/sim': '@memefreegames/sim@0.2.0'
+
+  '@memefreegames/analytics@0.2.0':
+    dependencies:
+      '@mfg/input': '@memefreegames/input@0.2.0'
+      zod: 4.6.7
+
+  '@memefreegames/audio@0.2.0':
+    dependencies:
+      '@mfg/settings': '@memefreegames/settings@0.2.0'
+      zod: 4.6.7
+
+  '@memefreegames/character@0.2.0(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(react@19.3.1)':
+    dependencies:
+      '@mfg/input': '@memefreegames/input@0.2.0'
+      '@mfg/ui': '@memefreegames/ui@0.2.0(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)'
       zod: 4.6.7
     optionalDependencies:
       react: 19.3.1
     transitivePeerDependencies:
       - '@types/react'
       - '@types/react-dom'
-      - react-dom
 
-  '@memefreegames/identity@0.1.0':
+  '@memefreegames/feedback@0.2.0':
+    dependencies:
+      zod: 4.6.7
+
+  '@memefreegames/identity@0.2.0':
     dependencies:
       '@simplewebauthn/browser': 13.3.0
       zod: 4.6.7
 
-  '@memefreegames/input@0.1.0':
+  '@memefreegames/input@0.2.0':
     dependencies:
       zod: 4.6.7
 
-  '@memefreegames/leaderboards@0.1.0':
+  '@memefreegames/leaderboards@0.2.0':
     dependencies:
       zod: 4.6.7
 
-  '@memefreegames/loot@0.1.0':
+  '@memefreegames/loot@0.2.0':
     dependencies:
       zod: 4.6.7
 
-  '@memefreegames/lore@0.1.0':
+  '@memefreegames/lore@0.2.0':
     dependencies:
-      '@mfg/posts': '@memefreegames/posts@0.1.0'
+      '@mfg/posts': '@memefreegames/posts@0.2.0'
       zod: 4.6.7
 
-  '@memefreegames/marketplace@0.1.0':
-    dependencies:
-      zod: 4.6.7
-
-  '@memefreegames/plans@0.1.0':
+  '@memefreegames/marketplace@0.2.0':
     dependencies:
       zod: 4.6.7
 
-  '@memefreegames/posts@0.1.0':
+  '@memefreegames/match@0.2.0':
+    dependencies:
+      '@mfg/realtime': '@memefreegames/realtime@0.2.0'
+      '@mfg/results': '@memefreegames/results@0.2.0'
+      '@mfg/sim': '@memefreegames/sim@0.2.0'
+      zod: 4.6.7
+
+  '@memefreegames/matchmaking@0.2.0':
+    dependencies:
+      '@mfg/realtime': '@memefreegames/realtime@0.2.0'
+      zod: 4.6.7
+
+  '@memefreegames/mirror@0.2.0':
+    dependencies:
+      '@mfg/rollback': '@memefreegames/rollback@0.2.0'
+
+  '@memefreegames/models@0.2.0':
     dependencies:
       zod: 4.6.7
 
-  '@memefreegames/realtime@0.1.0':
+  '@memefreegames/notify@0.2.0':
     dependencies:
-      '@mfg/ai': '@memefreegames/ai@0.1.0'
-      '@mfg/analytics': '@memefreegames/analytics@0.1.0'
-      '@mfg/identity': '@memefreegames/identity@0.1.0'
-      '@mfg/settings': '@memefreegames/settings@0.1.0'
+      '@mfg/realtime': '@memefreegames/realtime@0.2.0'
       zod: 4.6.7
 
-  '@memefreegames/resources@0.1.0':
+  '@memefreegames/plans@0.2.0':
     dependencies:
       zod: 4.6.7
 
-  '@memefreegames/results@0.1.0':
+  '@memefreegames/posts@0.2.0':
     dependencies:
-      '@mfg/achievements': '@memefreegames/achievements@0.1.0'
-      '@mfg/realtime': '@memefreegames/realtime@0.1.0'
       zod: 4.6.7
 
-  '@memefreegames/rollback@0.1.0':
+  '@memefreegames/realtime@0.2.0':
     dependencies:
-      '@mfg/realtime': '@memefreegames/realtime@0.1.0'
+      '@mfg/ai': '@memefreegames/ai@0.2.0'
+      '@mfg/analytics': '@memefreegames/analytics@0.2.0'
+      '@mfg/identity': '@memefreegames/identity@0.2.0'
+      '@mfg/settings': '@memefreegames/settings@0.2.0'
+      zod: 4.6.7
 
-  '@memefreegames/sdk@0.1.0(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(vite@8.3.5(@types/node@26.6.5))':
+  '@memefreegames/reputation@0.2.0':
     dependencies:
-      '@mfg/achievements': '@memefreegames/achievements@0.1.0'
-      '@mfg/ai': '@memefreegames/ai@0.1.0'
-      '@mfg/analytics': '@memefreegames/analytics@0.1.0'
-      '@mfg/character': '@memefreegames/character@0.1.0(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)'
-      '@mfg/identity': '@memefreegames/identity@0.1.0'
-      '@mfg/input': '@memefreegames/input@0.1.0'
-      '@mfg/leaderboards': '@memefreegames/leaderboards@0.1.0'
-      '@mfg/loot': '@memefreegames/loot@0.1.0'
-      '@mfg/lore': '@memefreegames/lore@0.1.0'
-      '@mfg/marketplace': '@memefreegames/marketplace@0.1.0'
-      '@mfg/plans': '@memefreegames/plans@0.1.0'
-      '@mfg/posts': '@memefreegames/posts@0.1.0'
-      '@mfg/realtime': '@memefreegames/realtime@0.1.0'
-      '@mfg/resources': '@memefreegames/resources@0.1.0'
-      '@mfg/results': '@memefreegames/results@0.1.0'
-      '@mfg/settings': '@memefreegames/settings@0.1.0'
-      '@mfg/social': '@memefreegames/social@0.1.0'
-      '@mfg/tuning': '@memefreegames/tuning@0.1.0'
-      '@mfg/voice': '@memefreegames/voice@0.1.0'
+      zod: 4.6.7
+
+  '@memefreegames/resources@0.2.0':
+    dependencies:
+      zod: 4.6.7
+
+  '@memefreegames/results@0.2.0':
+    dependencies:
+      '@mfg/achievements': '@memefreegames/achievements@0.2.0'
+      '@mfg/realtime': '@memefreegames/realtime@0.2.0'
+      '@mfg/reputation': '@memefreegames/reputation@0.2.0'
+      zod: 4.6.7
+
+  '@memefreegames/rollback@0.2.0':
+    dependencies:
+      '@mfg/realtime': '@memefreegames/realtime@0.2.0'
+
+  '@memefreegames/sdk@0.2.0(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(react@19.3.1)(vite@8.3.5(@types/node@26.6.5))':
+    dependencies:
+      '@mfg/achievements': '@memefreegames/achievements@0.2.0'
+      '@mfg/age-rating': '@memefreegames/age-rating@0.2.0'
+      '@mfg/ai': '@memefreegames/ai@0.2.0'
+      '@mfg/analytics': '@memefreegames/analytics@0.2.0'
+      '@mfg/character': '@memefreegames/character@0.2.0(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(react@19.3.1)'
+      '@mfg/feedback': '@memefreegames/feedback@0.2.0'
+      '@mfg/identity': '@memefreegames/identity@0.2.0'
+      '@mfg/input': '@memefreegames/input@0.2.0'
+      '@mfg/leaderboards': '@memefreegames/leaderboards@0.2.0'
+      '@mfg/loot': '@memefreegames/loot@0.2.0'
+      '@mfg/lore': '@memefreegames/lore@0.2.0'
+      '@mfg/marketplace': '@memefreegames/marketplace@0.2.0'
+      '@mfg/match': '@memefreegames/match@0.2.0'
+      '@mfg/matchmaking': '@memefreegames/matchmaking@0.2.0'
+      '@mfg/models': '@memefreegames/models@0.2.0'
+      '@mfg/notify': '@memefreegames/notify@0.2.0'
+      '@mfg/plans': '@memefreegames/plans@0.2.0'
+      '@mfg/posts': '@memefreegames/posts@0.2.0'
+      '@mfg/realtime': '@memefreegames/realtime@0.2.0'
+      '@mfg/resources': '@memefreegames/resources@0.2.0'
+      '@mfg/results': '@memefreegames/results@0.2.0'
+      '@mfg/settings': '@memefreegames/settings@0.2.0'
+      '@mfg/social': '@memefreegames/social@0.2.0'
+      '@mfg/tuning': '@memefreegames/tuning@0.2.0'
+      '@mfg/voice': '@memefreegames/voice@0.2.0'
       zod: 4.6.7
     optionalDependencies:
       vite: 8.3.5(@types/node@26.6.5)
@@ -1799,54 +1875,64 @@ snapshots:
       - '@types/react'
       - '@types/react-dom'
       - react
-      - react-dom
       - three
 
-  '@memefreegames/settings@0.1.0':
+  '@memefreegames/settings@0.2.0':
     dependencies:
       zod: 4.6.7
 
-  '@memefreegames/sim@0.1.0': {}
+  '@memefreegames/sim@0.2.0': {}
 
-  '@memefreegames/social@0.1.0':
+  '@memefreegames/social@0.2.0':
     dependencies:
-      '@mfg/identity': '@memefreegames/identity@0.1.0'
-      '@mfg/realtime': '@memefreegames/realtime@0.1.0'
+      '@mfg/identity': '@memefreegames/identity@0.2.0'
+      '@mfg/realtime': '@memefreegames/realtime@0.2.0'
       zod: 4.6.7
 
-  '@memefreegames/tuning@0.1.0':
+  '@memefreegames/tuning@0.2.0':
     dependencies:
       zod: 4.6.7
 
-  '@memefreegames/ui@0.1.0(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(react-dom@19.3.1(react@19.3.1))':
+  '@memefreegames/ui@0.2.0(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)':
     dependencies:
-      '@mfg/achievements': '@memefreegames/achievements@0.1.0'
-      '@mfg/ai': '@memefreegames/ai@0.1.0'
-      '@mfg/analytics': '@memefreegames/analytics@0.1.0'
-      '@mfg/identity': '@memefreegames/identity@0.1.0'
-      '@mfg/input': '@memefreegames/input@0.1.0'
-      '@mfg/leaderboards': '@memefreegames/leaderboards@0.1.0'
-      '@mfg/lore': '@memefreegames/lore@0.1.0'
-      '@mfg/marketplace': '@memefreegames/marketplace@0.1.0'
-      '@mfg/realtime': '@memefreegames/realtime@0.1.0'
-      '@mfg/settings': '@memefreegames/settings@0.1.0'
-      '@mfg/social': '@memefreegames/social@0.1.0'
-      '@mfg/voice': '@memefreegames/voice@0.1.0'
+      '@mfg/achievements': '@memefreegames/achievements@0.2.0'
+      '@mfg/age-rating': '@memefreegames/age-rating@0.2.0'
+      '@mfg/ai': '@memefreegames/ai@0.2.0'
+      '@mfg/analytics': '@memefreegames/analytics@0.2.0'
+      '@mfg/audio': '@memefreegames/audio@0.2.0'
+      '@mfg/feedback': '@memefreegames/feedback@0.2.0'
+      '@mfg/identity': '@memefreegames/identity@0.2.0'
+      '@mfg/input': '@memefreegames/input@0.2.0'
+      '@mfg/leaderboards': '@memefreegames/leaderboards@0.2.0'
+      '@mfg/loot': '@memefreegames/loot@0.2.0'
+      '@mfg/lore': '@memefreegames/lore@0.2.0'
+      '@mfg/marketplace': '@memefreegames/marketplace@0.2.0'
+      '@mfg/matchmaking': '@memefreegames/matchmaking@0.2.0'
+      '@mfg/mirror': '@memefreegames/mirror@0.2.0'
+      '@mfg/models': '@memefreegames/models@0.2.0'
+      '@mfg/notify': '@memefreegames/notify@0.2.0'
+      '@mfg/realtime': '@memefreegames/realtime@0.2.0'
+      '@mfg/reputation': '@memefreegames/reputation@0.2.0'
+      '@mfg/settings': '@memefreegames/settings@0.2.0'
+      '@mfg/sim': '@memefreegames/sim@0.2.0'
+      '@mfg/social': '@memefreegames/social@0.2.0'
+      '@mfg/voice': '@memefreegames/voice@0.2.0'
       marked: 18.1.1
       qrcode: 1.5.4
       radix-ui: 1.6.7(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       react: 19.3.1
+      react-dom: 19.3.1(react@19.3.1)
     transitivePeerDependencies:
       - '@types/react'
       - '@types/react-dom'
-      - react-dom
 
-  '@memefreegames/voice@0.1.0':
+  '@memefreegames/voice@0.2.0':
     dependencies:
-      '@mfg/realtime': '@memefreegames/realtime@0.1.0'
-      '@mfg/rollback': '@memefreegames/rollback@0.1.0'
-      '@mfg/settings': '@memefreegames/settings@0.1.0'
-      '@mfg/social': '@memefreegames/social@0.1.0'
+      '@mfg/input': '@memefreegames/input@0.2.0'
+      '@mfg/realtime': '@memefreegames/realtime@0.2.0'
+      '@mfg/rollback': '@memefreegames/rollback@0.2.0'
+      '@mfg/settings': '@memefreegames/settings@0.2.0'
+      '@mfg/social': '@memefreegames/social@0.2.0'
       zod: 4.6.7
 
   '@napi-rs/wasm-runtime@1.2.6(@emnapi/core@2.0.0-beta.2)(@emnapi/runtime@2.0.0-beta.2)':

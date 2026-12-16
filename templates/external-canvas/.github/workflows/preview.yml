@@ -9,7 +9,7 @@ permissions:
   id-token: write
 jobs:
   preview:
-    uses: olavblj/mfg-developer-toolkit/.github/workflows/external-game.yml@c836638626c1cae2d486b789fd7621000b8ce6f3
+    uses: olavblj/mfg-developer-toolkit/.github/workflows/external-game.yml@ac68cf9eff8c5f27b60ee89e4495ab8b7a17e8f8
     with:
       project: ${{ vars.MFG_PROJECT_ID }}
       version: 0.0.${{ github.run_number }}

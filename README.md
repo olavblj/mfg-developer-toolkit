@@ -4,7 +4,7 @@ Build an independent browser game with MFG's MIT-licensed SDK, shared character 
 
 ## Add MFG to an existing game
 
-Install the SDK with `npm install @memefreegames/sdk@0.1.0`. Import its manifest helpers from `@memefreegames/sdk` and browser integration from `@memefreegames/sdk/client`. Code already importing `@mfg/sdk` can install the alias with `npm install @mfg/sdk@npm:@memefreegames/sdk@0.1.0`.
+Install the SDK with `npm install @memefreegames/sdk@0.2.0`. Import its manifest helpers from `@memefreegames/sdk` and browser integration from `@memefreegames/sdk/client`. Code already importing `@mfg/sdk` can install the alias with `npm install @mfg/sdk@npm:@memefreegames/sdk@0.2.0`.
 
 ## Start a game
 
@@ -60,13 +60,13 @@ Read https://memefreegames.com/developers/agent.txt for the site guide.
 
 ## Staging previews for MFG testing
 
-Use staging when MFG asks you to test there. It has separate accounts and projects. Create and claim a project on the staging site, connect the repository through the GitHub App, and set the repository's Actions variable `MFG_PROJECT_ID` to that project's ID. Keep the starter's `.github/workflows/preview.yml` for this path. It runs on pushes to `main` or manual dispatch. Point its `uses:` line at the current staging workflow:
+Use staging when MFG asks you to test there. It has separate accounts and projects. Create and claim a project on the staging site, connect the repository through the GitHub App, and set the repository's Actions variable `MFG_PROJECT_ID` to that project's ID. Keep the starter's `.github/workflows/preview.yml` for this path. It runs on pushes to `main` or manual dispatch. It already points at the current staging workflow:
 
 ```yaml
 uses: olavblj/mfg-developer-toolkit/.github/workflows/external-game.yml@ac68cf9eff8c5f27b60ee89e4495ab8b7a17e8f8
 ```
 
-The earlier `c836638626c1cae2d486b789fd7621000b8ce6f3` that the starters ship with is still admitted, but its uploader rejects newer manifest fields such as `notify`.
+A game copied from an earlier starter may name `c836638626c1cae2d486b789fd7621000b8ce6f3`. It is still admitted, but its uploader rejects newer manifest fields such as `notify`, so update the `uses:` line.
 
 The staging API is `https://staging.memefreegames.com/api`. The requested audience is `https://staging.memefreegames.com/external`. The workflow builds without OIDC permission. A separate job downloads inert output and invokes the trusted uploader pinned to `b52ee9b0ab595e6987d02f921589535a7ffca0a1`. It creates a private staging preview. Publication remains an owner action. This workflow never publishes to production.
 
